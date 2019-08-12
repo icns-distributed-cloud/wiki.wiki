@@ -1,4 +1,4 @@
-# Topic structure for Caching-as-a-Service
+# Topic structure for Caching
 ## Topic rule
 This rule was designed considering newspaper publishing and subscribing concept for better understanding.
 1. A newspaper publisher publishes a newspaper. 
@@ -14,9 +14,6 @@ For example
 - USA/California/San Francisco/Silicon Valley
 - 5ff4a2ce-e485-40f4-826c-b1a5d81be9b6/status
 - Germany/Bavaria/car/2382340923453/latitude
-
-## Concept of Caching-as-a-Service and its topics
-![Messaging](https://drive.google.com/file/d/1LZrFspUezDBEWfY38GrjaG4ota8sMRwb/view?usp=sharing)
 
 ## Topics for **EDCrammer**
 NOTE - EDCrammer: Efficient Data Crammer
