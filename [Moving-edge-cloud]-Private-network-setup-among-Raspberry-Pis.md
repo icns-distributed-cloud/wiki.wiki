@@ -48,3 +48,11 @@ static ip_address=192.168.128.x+1/24
 static routers=192.168.128.1
 static domain_name_servers=192.168.128.1
 ```
+
+**References**
+* 서브넷팅이란? - IPv4 Subnetting. Available online: https://server-talk.tistory.com/46 (Accessed on 12 Aug 2019)
+* 서브넷 계산기로 IP범위 확인. Available online: https://handyhelper.tistory.com/43 (Accessed on 12 Aug 2019)
+* 크로스 케이블을 이용한 컴퓨터 직접 연결. Available online: https://itblog.lazyig.com/152 (Accessed on 12 Aug 2019)
+* PC두대 랜선 다이렉트 연결. Available online: https://pistris.tistory.com/2 (Accessed on 12 Aug 2019)
+* 라즈베리파이 유선랜 ip 고정 할당 설정. Available online: https://altongmon.tistory.com/637 (Accessed on 12 Aug 2019)
+* How to Setup a Raspberry Pi Static IP Address. Available online: https://pimylifeup.com/raspberry-pi-static-ip-address/ (Accessed on 12 Aug 2019)
