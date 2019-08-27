@@ -1,8 +1,7 @@
-# RPI - AP mode
+# Raspberry Pi (RPi) - Access Point (AP) mode
 
-### To use the FEC as a router, you must set the raspberry pi to AP(Access Point) mode.
-### By using the link below, Set up the raspberry pi to ap mode.
-
+### To use the FEC as a wireless router(Wi-Fi), AP(Access Point) mode setup is needed on a raspberry pi.
+### By using the link below, you can set up AP mode on the raspberry pi.
 
 
 
